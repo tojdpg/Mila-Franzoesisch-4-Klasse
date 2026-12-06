@@ -21,9 +21,6 @@
 <section class="ka-card"><h2>5 · Sachaufgaben</h2><div class="word"><p><strong>a)</strong> Ein Rundkurs ist 3147 m lang. Er wird 5-mal gefahren. Wie lang ist die Gesamtstrecke?</p><textarea class="answer long-answer" data-answer="15735" placeholder="Rechnung und Antwort"></textarea><p><strong>b)</strong> Pia liest ein Buch mit 546 Seiten in einer Woche. Wie viele Seiten liest sie durchschnittlich pro Tag?</p><textarea class="answer long-answer" data-answer="78" placeholder="Rechnung und Antwort"></textarea><p><strong>c)</strong> 12 Jungen und 9 Mädchen fahren ins Schullandheim. Insgesamt kostet es 2688 Euro. Wie viel zahlt jedes Kind?</p><textarea class="answer long-answer" data-answer="128" placeholder="Rechnung und Antwort"></textarea></div></section>
 <button class="check" id="check" type="button">Antworten prüfen</button><button class="check print" type="button" onclick="window.print()">Drucken</button><p class="feedback" id="feedback" aria-live="polite"></p><p class="footer-note">Tipp: Fehler sind Hinweise. Rechne den Rechenweg noch einmal langsam und stelle die Zahlen sauber untereinander.</p>
 </main>
-<script>
-const norm=v=>String(v).replace(/\s/g,'').replace(/,/g,'.').toLowerCase();
-document.querySelector('#check').addEventListener('click',()=>{let right=0,all=0;document.querySelectorAll('[data-answer]').forEach(el=>{all++;const expected=norm(el.dataset.answer);const value=norm(el.value);const ok=el.tagName==='TEXTAREA'?value.includes(expected):value===expected;el.style.borderColor=ok?'#19704d':'#b23b39';if(ok)right++;});const f=document.querySelector('#feedback');f.textContent=`${right} von ${all} richtig.`;f.className=`feedback ${right===all?'ok':'no'}`;});
-</script>
+<script src="../school-sync.js?v=20261206-klassenarbeit" data-profile="mila" data-apps="mathe/klassenarbeit.js?v=20261206-klassenarbeit"></script>
 </body>
 </html>
